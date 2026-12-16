@@ -150,8 +150,11 @@ footer p {
     font-size: 14px;
 }
 #home img {
-    border-radius: 50%;
-    border: 4px solid darkblue;
+    width: 320px;
+    max-width: 90%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 0;
     margin-bottom: 15px;
 }
 html {
@@ -161,6 +164,33 @@ nav strong {
     color: orange;
     font-size: 20px;
     margin-right: 20px;
+}
+.cta-button {
+    display: inline-block;
+    background-color: #f28c28;
+    color: white;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #0b1f3a;
+    transform: translateY(-3px);
+}
+#about {
+    background-color: white;
+    padding: 25px;
+    margin-top: 20px;
+    border-radius: 10px;
+    line-height: 1.7;
+}
+
+#about h2 {
+    text-align: center;
 }
 </style>
 
@@ -177,18 +207,28 @@ nav strong {
 </nav>
   
     <section id="home">
-    <img src="https://placehold.co/180x180/1e3a8a/ffffff?text=My+Photo"
-     alt="Profile placeholder"
-     width="180">
-    <h1>Welcome to My Web Development Portfolio</h1>
-
-    <p id="about">
-    Hello! I am an aspiring professional web developer.
-    I create modern, responsive and user-friendly websites
-    using HTML, CSS and JavaScript.
+      <img src="./omusugu-logo.webp.png" alt="Omusugu Web Designs Logo">
+    
+   <h1>Professional Websites That Grow Your Business</h1>
+    <p>
+    Welcome to Omusugu Web Designs!
+    We create modern, responsive and affordable websites
+    for businesses and individuals in Kenya and internationally.
+    Let's build your online presence together.
 </p>
 
     <h2>Let's Build Something Great!</h2>
+    <a href="#contact" class="cta-button">Get a Website</a>
+</section>
+<section id="about">
+    <h2>About Omusugu Web Designs</h2>
+
+    <p>
+        Omusugu Web Designs is a web design business
+        dedicated to helping businesses establish a strong
+        online presence. We focus on creating attractive,
+        user-friendly and mobile-responsive websites.
+    </p>
 </section>
 <a href="Collins_Omusugu_Web_Developer_CV.pdf" download>
     Download My CV
@@ -210,13 +250,24 @@ nav strong {
     <li>Work with clients and businesses</li>
 </ol>
     <h2 id="services">My Services</h2>
-
 <div class="services">
-    <div class="service">Website Design</div>
-    <div class="service">HTML Development</div>
-    <div class="service">CSS Styling</div>
-</div>
 
+    <div class="service">
+        <h3>Website Design</h3>
+        <p>Modern and attractive websites for businesses and individuals.</p>
+    </div>
+
+    <div class="service">
+        <h3>HTML Development</h3>
+        <p>Well-structured websites built using clean HTML code.</p>
+    </div>
+
+    <div class="service">
+        <h3>CSS Styling</h3>
+        <p>Beautiful layouts, colours and responsive designs for all devices.</p>
+    </div>
+
+</div>
 
 <h2 id="contact">Contact Me</h2>
 
@@ -268,9 +319,9 @@ function changeBackground() {
     <p>
         <a href="https://www.google.com">Visit Google</a>
     </p>
-<footer>
-    <p>© 2026 My Portfolio. All Rights Reserved.</p>
-    <p>Designed by Me</p>
+    <footer>
+<p>© 2026 Omusugu Web Designs. All Rights Reserved.</p>
+<p>Designed by Omusugu Web Designs</p>
 </footer>
 </body>
 </html>
