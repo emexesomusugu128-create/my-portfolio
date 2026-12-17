@@ -4,15 +4,18 @@
 <head>
    <title>Omusugu Web Designs | Professional Website Designer</title>
 <meta name="description" content="Omusugu Web Designs creates modern, responsive and affordable websites for businesses and individuals in Kenya and internationally."> 
-    
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
 <style>
     body {
         background-color: #f0f4f8;
         font-family: Arial;
         width: 80%;
+        max-width: 1200px;
         margin: auto;
     }
-
+    * {
+    box-sizing: border-box;
+}
     h1 {
         color: #0b1f3a;
         text-align: center;
@@ -56,15 +59,16 @@
     box-shadow: 0 4px 8px rgba(0,0,0,0.2);
     transition: transform 0.3s;
 }
-.service:hover {
-    transform: translateY(-5px);
-}
+
     #home {
     background-color: white;
     padding: 30px 20px;
     margin-top: 20px;
     border-radius: 10px;
     text-align: center;
+}
+.service:hover {
+    transform: translateY(-8px);
 }
 
 #home p {
@@ -75,40 +79,73 @@
 #home h2 {
     color: darkblue;
 }
-
-    nav {
+nav {
     background-color: #0b1f3a;
     padding: 20px;
     text-align: center;
+    border-radius: 10px;
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
 }
     
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+    
+ nav a:hover {
+    color: white;
+    background-color: #f28c28;
+    transform: translateY(-3px);
+    
+}
+
+  
+@media (max-width: 600px) {
+
+    body {
+        width: 95%;
+    }
+
+    nav {
+        padding: 15px 5px;
+    }
 
     nav a {
-        color: white;
-        text-decoration: none;
-        margin: 15px;
-        font-weight: bold;
+        display: inline-block;
+        margin: 8px;
+        font-size: 14px;
     }
 
-    @media (max-width: 600px) {
-        body {
-            width: 95%;
-        }
-
-        .services {
-            grid-template-columns: 1fr;
-        }
-
-        .skills {
-            flex-direction: column;
-            text-align: center;
-        }
-
-        nav a {
-            display: inline-block;
-            margin: 8px;
-        }
+    .services {
+        grid-template-columns: 1fr;
     }
+
+    .skills {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .service {
+        padding: 20px;
+    }
+
+    #home img {
+        width: 170px;
+    }
+
+}
+
+
+    
     input {
     width: 100%;
     padding: 12px;
@@ -150,12 +187,12 @@ footer p {
     font-size: 14px;
 }
 #home img {
-    width: 320px;
+    width: 220px;
     max-width: 90%;
     height: auto;
     object-fit: contain;
-    border-radius: 0;
-    margin-bottom: 15px;
+    display: block;
+    margin: 0 auto 25px;
 }
 html {
     scroll-behavior: smooth;
@@ -192,6 +229,43 @@ nav strong {
 #about h2 {
     text-align: center;
 }
+#services-section {
+    background-color: white;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 10px;
+}
+
+#services-section h2 {
+    text-align: center;
+}
+footer {
+    background-color: #0b1f3a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+
+footer h3 {
+    color: #f28c28;
+}
+.whatsapp-btn {
+    display: inline-block;
+    background-color: #25D366;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.whatsapp-btn:hover {
+    background-color: #128C7E;
+    transition: 0.3s;
+}
 </style>
 
 </head>
@@ -207,7 +281,9 @@ nav strong {
 </nav>
   
     <section id="home">
-      <img src="./omusugu-logo.webp.png" alt="Omusugu Web Designs Logo">
+    <img src="./omusugu-logo.webp.png"
+     alt="Omusugu Web Designs Logo"
+     loading="lazy">
     
    <h1>Professional Websites That Grow Your Business</h1>
     <p>
@@ -249,44 +325,65 @@ nav strong {
     <li>Provide professional web design services</li>
     <li>Work with clients and businesses</li>
 </ol>
+ <section id="services-section">
+
     <h2 id="services">My Services</h2>
-<div class="services">
 
-    <div class="service">
-        <h3>Website Design</h3>
-        <p>Modern and attractive websites for businesses and individuals.</p>
+    <div class="services">
+
+        <div class="service">
+            <h3>Website Design</h3>
+            <p>Modern and attractive websites for businesses and individuals.</p>
+        </div>
+
+        <div class="service">
+            <h3>HTML Development</h3>
+            <p>Well-structured websites built using clean HTML code.</p>
+        </div>
+
+        <div class="service">
+            <h3>CSS Styling</h3>
+            <p>Beautiful layouts, colours and responsive designs for all devices.</p>
+        </div>
+
     </div>
 
-    <div class="service">
-        <h3>HTML Development</h3>
-        <p>Well-structured websites built using clean HTML code.</p>
-    </div>
-
-    <div class="service">
-        <h3>CSS Styling</h3>
-        <p>Beautiful layouts, colours and responsive designs for all devices.</p>
-    </div>
-
-</div>
-
+</section>
 <h2 id="contact">Contact Me</h2>
 
 
-<form onsubmit="submitForm(event)">
+<form action="https://formsubmit.co/collinsomusugu063@gmail.com" method="POST">
+
     <label>Your Name:</label>
-    <input type="text" id="visitorName" required>
+    <input type="text" name="name" placeholder="Enter your name" required>
 
     <br><br>
 
     <label>Your Email:</label>
-    <input type="email" id="visitorEmail" required>
+    <input type="email" name="email" placeholder="Enter your email" required>
 
     <br><br>
 
-    <button type="submit">
-        Send Message
-    </button>
+    <label>Your Message:</label>
+    <textarea name="message" rows="5" placeholder="How can we help you?" required></textarea>
+
+    <br><br>
+
+    <input type="hidden" name="_subject" value="New Website Enquiry - Omusugu Web Designs">
+
+    <button type="submit">Send Message</button>
+
 </form>
+
+<br>
+
+<a href="https://wa.me/254721471136?text=Hello%20Omusugu%20Web%20Designs,%20I%20need%20a%20website."
+   target="_blank"
+   class="whatsapp-btn">
+    Chat with Us on WhatsApp
+</a>
+
+
 
 <script>
    
@@ -319,9 +416,16 @@ function changeBackground() {
     <p>
         <a href="https://www.google.com">Visit Google</a>
     </p>
-    <footer>
-<p>© 2026 Omusugu Web Designs. All Rights Reserved.</p>
-<p>Designed by Omusugu Web Designs</p>
+ <footer>
+    <h3>OMUSUGU WEB DESIGNS</h3>
+
+    <p>Building Your Business Online</p>
+
+    <p>Professional Websites | Modern Designs | Affordable Solutions</p>
+
+    <p>© 2026 Omusugu Web Designs. All Rights Reserved.</p>
+
+    <p>Designed with passion by Omusugu Web Designs.</p>
 </footer>
 </body>
 </html>
