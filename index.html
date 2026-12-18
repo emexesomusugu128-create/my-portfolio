@@ -2,8 +2,19 @@
 <!DOCTYPE html>
 <html>
 <head>
-   <title>Omusugu Web Designs | Professional Website Designer</title>
-<meta name="description" content="Omusugu Web Designs creates modern, responsive and affordable websites for businesses and individuals in Kenya and internationally."> 
+   <title>Omusugu Web Designs | Affordable Website Design in Kenya</title>
+ <meta name="description" content="Looking for affordable website design in Kenya? Omusugu Web Designs builds modern, professional and mobile-friendly websites for businesses, restaurants and individuals. Contact us today.">
+ <meta name="keywords" content="website design Kenya, affordable web design, web developer Kenya, business websites, restaurant website design, responsive website development, Omusugu Web Designs">
+ <!-- Social Media Sharing -->
+<meta property="og:title" content="Omusugu Web Designs | Affordable Website Design in Kenya">
+
+<meta property="og:description" content="We create modern, professional and mobile-friendly websites for businesses and individuals in Kenya and internationally.">
+
+<meta property="og:image" content="https://emexesomusugu128-create.github.io/my-portfolio/omusugu-logo.webp.png">
+
+<meta property="og:url" content="https://emexesomusugu128-create.github.io/my-portfolio/">
+
+<meta property="og:type" content="website">
 <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
 <style>
     body {
@@ -276,9 +287,10 @@ footer h3 {
 
 .projects-container {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 25px;
     margin-top: 30px;
+    align-items: stretch;
 }
 
 .project-card {
@@ -288,6 +300,8 @@ footer h3 {
     box-shadow: 0 5px 18px rgba(0,0,0,0.12);
     overflow: hidden;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+flex-direction: column;
 }
 
 .project-card:hover {
@@ -319,6 +333,7 @@ footer h3 {
 
 .project-card a {
     display: inline-block;
+    margin-top: auto;
     background-color: #f28c28;
     color: white;
     padding: 12px 22px;
