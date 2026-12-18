@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://emexesomusugu128-create.github.io/my-portfolio/sitemap.xml
+Sitemap: https://emexesomugu128-create.github.io/my-portfolio/sitemap.xml
